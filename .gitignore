@@ -1,0 +1,26 @@
+# Unity-generated directories
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Local tooling and exports
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.unitypackage
+.DS_Store
+Thumbs.db
+
+# Unused local system font
+/Assets/Fonts/simhei.ttf
+/Assets/Fonts/simhei.ttf.meta
